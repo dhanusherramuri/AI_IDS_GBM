@@ -124,7 +124,7 @@ def load_task_data(task: str) -> dict:
     return {
 
         "task": task,
-        
+
         "feature_info": feature_info,
 
         "feature_names": feature_names,

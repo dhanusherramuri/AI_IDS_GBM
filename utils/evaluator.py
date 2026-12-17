@@ -45,9 +45,9 @@ def evaluate_model(
 
     start = time.perf_counter()
 
-    predictions = model.predict(X_test)
-    
-    probabilities = None
+    probabilities = model.predict_proba(X_test)
+
+    predictions = (probabilities[:,1] >= 0.5).astype(int)
 
     if hasattr(model, "predict_proba"):
         probabilities = model.predict_proba(X_test)

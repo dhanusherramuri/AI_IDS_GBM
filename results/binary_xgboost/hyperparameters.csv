@@ -1,0 +1,8 @@
+Parameter,Value
+colsample_bytree,0.9
+gamma,0.0
+learning_rate,0.1
+max_depth,6.0
+min_child_weight,1.0
+n_estimators,500.0
+subsample,0.8
