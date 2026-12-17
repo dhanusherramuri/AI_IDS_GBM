@@ -1,0 +1,26 @@
+{
+  "n_candidate": 39,
+  "n_selected": 19,
+  "median_gain_threshold": 41204.94027265534,
+  "selected": [
+    "Header_Length",
+    "Time_To_Live",
+    "Rate",
+    "fin_flag_number",
+    "syn_flag_number",
+    "psh_flag_number",
+    "HTTP",
+    "HTTPS",
+    "DNS",
+    "SSH",
+    "UDP",
+    "ICMP",
+    "Tot sum",
+    "Min",
+    "Max",
+    "AVG",
+    "Std",
+    "IAT",
+    "Number"
+  ]
+}
